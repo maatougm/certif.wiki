@@ -1,0 +1,1 @@
+![cerif freecodecamp](https://cdn.discordapp.com/attachments/1005261417227759697/1207105167997276200/certif.jpg?ex=65de6f4a&is=65cbfa4a&hm=2397d7ba2073f8b569d978aed6fe445c7835deeda86d90ac1bd49d43fcac87bc&)Welcome to the certif wiki!
